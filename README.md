@@ -95,49 +95,46 @@ Data Structures and Algorithms using C
 Object-Oriented Programming using Java
 
 More subjects will be added according to the university curriculum and learning progress.
-
-Subject availability and semester mapping will be updated as the repository grows.
 📂 Repository Organization
 
 All documentation follows a semester-wise, subject-wise and unit-wise structure.
 
+<details>
+<summary>📁 View Project Structure</summary>
+
 text
-Personal-CS-Knowledge-Hub/
-│
+MSRIT-College-Study-materials/
 ├── README.md
-│
-├── prompts/
-│   └── subject-notes-prompt.md
-│
 ├── docs/
 │   ├── index.md
-│   │
-│   ├── subjects/
-│   │   │
-│   │   ├── semester-3/
-│   │   │   │
-│   │   │   ├── computer-networks/
-│   │   │   │   ├── unit-1.md
-│   │   │   │   ├── unit-2.md
-│   │   │   │   ├── unit-3.md
-│   │   │   │   ├── unit-4.md
-│   │   │   │   └── unit-5.md
-│   │   │   │
-│   │   │   └── other-subjects/
-│   │   │
-│   │   └── future-semesters/
-│   │
-│   ├── resources/
-│   └── assets/
-│       ├── images/
-│       └── diagrams/
-│
+│   └── subjects/
+│       ├── semester-3/
+│       │   └── computer-networks/
+│       │       ├── unit-1.md
+│       │       ├── unit-2.md
+│       │       ├── unit-3.md
+│       │       ├── unit-4.md
+│       │       └── unit-5.md
+│       ├── other-subjects/
+│       └── future-semesters/
+├── resources/
+├── assets/
+│   ├── images/
+│   └── diagrams/
 ├── .github/
 │   └── workflows/
-│
 ├── .obsidian/
 ├── .gitignore
 └── zensical.toml
+
+
+</details>
+
+
+
+One important thing: Make sure you use three backticks before and after the entire tree, not around individual lines.
+
+Your README will now look clean in GitHub's normal view too! 🚀
 
 📑 How Each Unit Is Documented
 
