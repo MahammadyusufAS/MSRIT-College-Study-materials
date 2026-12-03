@@ -4,5 +4,5 @@
 /**
  * 
  */
-module CSE3sem {
+module Java_Lab {
 }
