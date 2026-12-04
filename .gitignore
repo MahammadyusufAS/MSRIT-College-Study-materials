@@ -12,7 +12,7 @@
 *.class
 *.pyc
 *.pyo
-
+.metadata
 # =========================
 # Build directories
 # =========================
@@ -22,6 +22,10 @@ bin/
 obj/
 out/
 __pycache__/
+.classpath
+.project
+Servers
+.settings
 
 # =========================
 # VS Code
@@ -148,4 +152,4 @@ Replace `YOUR_GITHUB_REPOSITORY_URL` with your actual repository URL.
 
 **My recommendation:** Keep one GitHub repository called `Programming-Practice` and organize all four languages inside it. This will make your learning progress easy to track.
 
-I can also help you create a professional `README.md` for your programming repository.
+I can also help you create a professional `README.md` for your programming repository.3rd SEM/OOP's_with_JAVA/LAB/CSE3sem/.metadata/
